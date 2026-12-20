@@ -96,6 +96,7 @@ Solutions for agent memory, context, and state management.
 - [Letta (MemGPT)](https://github.com/letta-ai/letta) - Agents with long-term memory and self-editing capabilities.
 - [Chromem-go](https://github.com/philippgille/chromem-go) - Embeddable vector database for Go.
 - [MotherDuck](https://motherduck.com/) - Serverless analytics for agent state management.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## RAG (Retrieval-Augmented Generation)
 
