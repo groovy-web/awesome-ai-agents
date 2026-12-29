@@ -138,6 +138,7 @@ Track agent performance, costs, and behavior in production.
 - [LangFuse](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform.
 - [Helicone](https://github.com/Helicone/helicone) - Open-source LLM observability platform.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - ML observability for LLMs, agents, and RAG.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare repeated n8n mission runs and trace measured model observations to their receipts.
 - [Weights & Biases](https://wandb.ai/) - ML experiment tracking with LLM support.
 - [Braintrust](https://www.braintrust.dev/) - Evaluation, logging, and prompt management.
 
